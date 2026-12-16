@@ -25,7 +25,6 @@ def handler(request: httpx.Request) -> httpx.Response:
             request.url.path, "1:1"
         )
         return httpx.Response(200, content=mock_png(ratio), headers={"content-type": "image/png"})
-<<<<<<< HEAD
     # Both supported gateway API prefixes retain completely offline fixture routing.
     path = request.url.path
     if path.startswith("/api/v1/"):
@@ -52,9 +51,6 @@ def handler(request: httpx.Request) -> httpx.Response:
             200, json={"data": [{"b64_json": encoded, "media_type": "image/png"}]}
         )
     if path == "/v1/chat/completions":
-=======
-    if request.url.path in {"/v1/chat/completions", "/api/v1/chat/completions"}:
->>>>>>> e1bceadbfb88804d229fe0898f7d41be4bd5116f
         body = json.loads(request.content)
         system = body["messages"][0]["content"]
         if "ROLE: WEBSITE_DESIGN" in system:

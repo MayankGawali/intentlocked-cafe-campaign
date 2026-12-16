@@ -1,6 +1,5 @@
 # Requirements and acceptance evidence
 
-<<<<<<< HEAD
 ## Website wizard recovery — 10 October 2026
 
 | Observed requirement | Feature / invariant | Evidence |
@@ -63,14 +62,14 @@ Details and verification limits: [INTENT_RECOVERY_2026-10-10.md](INTENT_RECOVERY
 Detailed limitations, changed files and primary sources:
 [SCREENSHOT_RECOVERY_2026-10-10.md](SCREENSHOT_RECOVERY_2026-10-10.md).
 
-=======
+## Website OpenRouter update — 10 October 2026
+
 Website OpenRouter update: selected Qwen3 Coder Flash, public catalogue verified;
 strict design schema and code-rendered facts retained. Fourteen added design tests,
 597 full backend tests, nine client cases and two HTTPS browser cases pass. Optional
 sections, images, multilingual rendering, mobile layout, ZIP and protected publish
 flow are checked. Authenticated OpenRouter/Netlify and native review remain pending.
 See [executed website evidence](WEBSITE_OPENROUTER.md).
->>>>>>> e1bceadbfb88804d229fe0898f7d41be4bd5116f
 
 ## Campaign / prediction / poster / video debug — 10 October 2026
 
